@@ -1,0 +1,7 @@
+package com.xunmeng.pinduoduo.basiccomponent.a;
+
+import com.google.protobuf.s;
+
+/* loaded from: classes.dex */
+public interface b extends s {
+}

@@ -1,0 +1,61 @@
+package com.xunmeng.pinduoduo.msg_base_resource.util;
+
+/* compiled from: Pdd */
+/* loaded from: classes5.dex */
+public enum ReadyImprCode {
+    READY(10000),
+    EMPTY_DATA(9999),
+    INVALID_DATA(9998),
+    NOT_READY(9997),
+    AB_NOT_HIT(9996),
+    INVALID_OCCASION(9995),
+    LOCAL_DAU(9993),
+    NO_NOTICE_PERMISSION(9992),
+    SCREEN_OFF(9991),
+    SCREEN_ON(9990),
+    SCREEN_LOCK(9989),
+    LANDSCAPE(9988),
+    AUDIO_PLAY(9987),
+    TELEPHONE_CALL(9986),
+    PDD_FOREGROUND(9985),
+    QUOTA_LIMIT(9984),
+    SHOW_CONFIG(9983),
+    TEMPLATE_NO_DATA(9799),
+    TEMPLATE_DOWNLOAD_ERROR(9798),
+    RESOURCE_FREQUCENCY_LIMIT(9796),
+    RESOURCE_ENQUEUE(9795),
+    METHOD_NOT_SUPPORT(9794),
+    RENDER_RESTRICT_LANDSCAPE(9699),
+    RENDER_RESTRICT_SCREEN_OFF(9698),
+    RENDER_RESTRICT_LOCK(9697),
+    RENDER_RESTRICT_PDD_FOREGROUND(9694),
+    RENDER_RESTRICT_PHONE_CALLING(9693),
+    RENDER_RESTRICT_DAU(9692),
+    RENDER_RESTRICT_ADD_VIEW(9690),
+    RENDER_RESTRICT_AUDIO_PLAY(9688),
+    RENDER_RESTRICT_PDD_FOREGROUND_V2(9687),
+    RENDER_RESTRICT_MAX_IMPR_COUNT_V2(9685),
+    RENDER_RESTRICT_AIRPLANE_MODE(9682),
+    RENDER_RESTRICT_POP_DATA_ERROR(9680),
+    RENDER_RESTRICT_MICROPHONE_USING(9676),
+    RENDER_RESTRICT_CAMERA_USING(9675),
+    NO_OVERLAY_PERMISSION(9674),
+    OVERLAY_EXCEPTION_DOWNGRADE(9673);
+    
+    private int code;
+
+    public boolean isReady() {
+        if (this.code == READY.code) {
+            return true;
+        }
+        return false;
+    }
+
+    ReadyImprCode(int i) {
+        this.code = i;
+    }
+
+    public int getCode() {
+        return this.code;
+    }
+}

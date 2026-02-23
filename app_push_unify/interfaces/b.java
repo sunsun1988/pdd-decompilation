@@ -1,0 +1,9 @@
+package com.xunmeng.pinduoduo.app_push_unify.interfaces;
+
+import org.json.JSONObject;
+
+/* compiled from: Pdd */
+/* loaded from: classes3.dex */
+public interface b {
+    boolean onHandleData(JSONObject jSONObject);
+}

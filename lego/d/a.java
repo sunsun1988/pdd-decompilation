@@ -1,0 +1,7 @@
+package com.xunmeng.pinduoduo.lego.d;
+
+/* compiled from: Pdd */
+/* loaded from: classes4.dex */
+public interface a {
+    void a(int i);
+}

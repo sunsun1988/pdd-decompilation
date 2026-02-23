@@ -1,0 +1,5 @@
+package com.xunmeng.pinduoduo.apm.common.utils;
+
+/* loaded from: classes.dex */
+public interface t extends com.google.protobuf.s {
+}

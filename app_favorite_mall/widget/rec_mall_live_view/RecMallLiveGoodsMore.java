@@ -1,0 +1,46 @@
+package com.xunmeng.pinduoduo.app_favorite_mall.widget.rec_mall_live_view;
+
+import android.content.Context;
+import android.util.AttributeSet;
+import android.view.LayoutInflater;
+import android.widget.FrameLayout;
+import android.widget.ImageView;
+import android.widget.TextView;
+import com.xunmeng.pinduoduo.aop_defensor.l;
+import com.xunmeng.pinduoduo.app_favorite_mall.entity.FavoriteMallInfo;
+import com.xunmeng.pinduoduo.glide.GlideUtils;
+import xmg.mobilebase.kenit.loader.R;
+
+/* compiled from: Pdd */
+/* loaded from: classes3.dex */
+public class RecMallLiveGoodsMore extends FrameLayout {
+    private ImageView b;
+    private TextView c;
+    private TextView d;
+
+    public void a(FavoriteMallInfo.f fVar, String str, String str2) {
+        l.O(this.c, str);
+        String c = fVar.c();
+        if (c != null) {
+            GlideUtils.with(getContext()).load(c).into(this.b);
+        }
+        l.O(this.d, str2);
+    }
+
+    public RecMallLiveGoodsMore(Context context, AttributeSet attributeSet) {
+        super(context, attributeSet);
+        e(context);
+    }
+
+    public RecMallLiveGoodsMore(Context context, AttributeSet attributeSet, int i) {
+        super(context, attributeSet, i);
+        e(context);
+    }
+
+    private void e(Context context) {
+        LayoutInflater.from(context).inflate(R.layout.pdd_res_0x7f0c0249, this);
+        this.b = (ImageView) findViewById(R.id.pdd_res_0x7f091644);
+        this.c = (TextView) findViewById(R.id.count);
+        this.d = (TextView) findViewById(R.id.pdd_res_0x7f091648);
+    }
+}

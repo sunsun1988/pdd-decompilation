@@ -1,0 +1,18 @@
+package com.xunmeng.pinduoduo.timeline.new_moments.cell;
+
+import android.view.View;
+
+/* loaded from: classes6.dex */
+public final /* synthetic */ class qc implements View.OnClickListener {
+
+    /* renamed from: a  reason: collision with root package name */
+    static final View.OnClickListener f24236a = new qc();
+
+    @Override // android.view.View.OnClickListener
+    public void onClick(View view) {
+        qb.g(view);
+    }
+
+    private qc() {
+    }
+}

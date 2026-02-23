@@ -1,0 +1,17 @@
+package com.xunmeng.pinduoduo.app_favorite_mall.track;
+
+import com.xunmeng.pinduoduo.app_favorite_mall.entity.FavoriteMallInfo;
+import com.xunmeng.pinduoduo.util.impr.Trackable;
+
+/* compiled from: Pdd */
+/* loaded from: classes3.dex */
+public class m extends Trackable<FavoriteMallInfo> {
+
+    /* renamed from: a  reason: collision with root package name */
+    public int f7459a;
+
+    public m(FavoriteMallInfo favoriteMallInfo, String str, int i) {
+        super(favoriteMallInfo, str);
+        this.f7459a = i;
+    }
+}

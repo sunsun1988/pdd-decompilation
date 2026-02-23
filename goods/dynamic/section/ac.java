@@ -1,0 +1,18 @@
+package com.xunmeng.pinduoduo.goods.dynamic.section;
+
+import java.util.List;
+
+/* loaded from: classes4.dex */
+public final /* synthetic */ class ac implements com.xunmeng.pinduoduo.arch.foundation.a.d {
+
+    /* renamed from: a  reason: collision with root package name */
+    static final com.xunmeng.pinduoduo.arch.foundation.a.d f15730a = new ac();
+
+    @Override // com.xunmeng.pinduoduo.arch.foundation.a.d
+    public boolean test(Object obj) {
+        return aa.z((List) obj);
+    }
+
+    private ac() {
+    }
+}

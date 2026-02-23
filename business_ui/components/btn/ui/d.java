@@ -1,0 +1,63 @@
+package com.xunmeng.pinduoduo.business_ui.components.btn.ui;
+
+import android.content.Context;
+import android.content.res.ColorStateList;
+import android.view.View;
+import com.xunmeng.pinduoduo.business_ui.components.btn.a;
+import com.xunmeng.pinduoduo.util.ap;
+import xmg.mobilebase.kenit.loader.R;
+
+/* compiled from: Pdd */
+/* loaded from: classes3.dex */
+public class d implements o {
+    private Context j;
+
+    @Override // com.xunmeng.pinduoduo.business_ui.components.btn.ui.o
+    public int b(int i) {
+        return View.MeasureSpec.makeMeasureSpec(a.InterfaceC0506a.f8867a, 1073741824);
+    }
+
+    @Override // com.xunmeng.pinduoduo.business_ui.components.btn.ui.o
+    public ColorStateList c(boolean z) {
+        return ap.a(this.j, R.color.pdd_res_0x7f0602a7, R.color.pdd_res_0x7f0602a6, 17170443, R.color.pdd_res_0x7f0602a5);
+    }
+
+    public d(Context context) {
+        this.j = context;
+    }
+
+    @Override // com.xunmeng.pinduoduo.business_ui.components.btn.ui.o
+    public int a(int i) {
+        return View.MeasureSpec.makeMeasureSpec(View.MeasureSpec.getSize(i) - a.InterfaceC0506a.q, 1073741824);
+    }
+
+    @Override // com.xunmeng.pinduoduo.business_ui.components.btn.ui.o
+    public int h() {
+        return p.a(this);
+    }
+
+    @Override // com.xunmeng.pinduoduo.business_ui.components.btn.ui.o
+    public int i() {
+        return p.b(this);
+    }
+
+    @Override // com.xunmeng.pinduoduo.business_ui.components.btn.ui.o
+    public int d() {
+        return 17;
+    }
+
+    @Override // com.xunmeng.pinduoduo.business_ui.components.btn.ui.o
+    public int e() {
+        return R.drawable.pdd_res_0x7f0704e4;
+    }
+
+    @Override // com.xunmeng.pinduoduo.business_ui.components.btn.ui.o
+    public int f() {
+        return 0;
+    }
+
+    @Override // com.xunmeng.pinduoduo.business_ui.components.btn.ui.o
+    public int g() {
+        return 0;
+    }
+}

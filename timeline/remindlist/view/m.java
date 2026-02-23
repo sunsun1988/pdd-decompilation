@@ -1,0 +1,19 @@
+package com.xunmeng.pinduoduo.timeline.remindlist.view;
+
+import android.app.Activity;
+import com.aimi.android.common.util.ActivityToastUtil;
+import com.xunmeng.pinduoduo.util.ImString;
+import xmg.mobilebase.kenit.loader.R;
+
+/* loaded from: classes6.dex */
+public final /* synthetic */ class m implements com.xunmeng.pinduoduo.arch.foundation.a.a {
+    static final com.xunmeng.pinduoduo.arch.foundation.a.a b = new m();
+
+    @Override // com.xunmeng.pinduoduo.arch.foundation.a.a
+    public void a(Object obj) {
+        ActivityToastUtil.showActivityToast((Activity) obj, ImString.get(R.string.app_timeline_remind_rec_goods_init_select_empty_toast));
+    }
+
+    private m() {
+    }
+}
